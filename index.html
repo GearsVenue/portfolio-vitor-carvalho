@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Vítor Carvalho, estudante de Jogos Digitais.">
+  <title>Vítor Carvalho | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho fixo para manter a navegação acessível em todas as seções. -->
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Início">VÍTOR CARVALHO</a>
+
+    <button class="menu-toggle" id="menu-toggle" type="button"
+      aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+
+    <nav id="menu" aria-label="Navegação principal">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#formacao">Formação</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="tema-toggle" id="tema-toggle" type="button" aria-label="Alternar tema">☼ Tema</button>
+  </header>
+
+  <main id="inicio">
+    <!-- Apresentação inicial do portfólio. -->
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">ESTUDANTE DE JOGOS DIGITAIS</p>
+        <h1>Olá, sou <span>Vítor Carvalho</span>.</h1>
+        <p class="resumo">Tenho interesse em arte 3D, design e animação. Neste espaço, reúno um pouco da minha formação, das ferramentas que estou aprendendo e de um projeto de jogo.</p>
+        <a class="botao" href="#portfolio">Ver projeto</a>
+      </div>
+
+      <div class="hero-card" aria-label="Elemento visual com as iniciais do nome">
+        <div class="orb" aria-hidden="true">VC</div>
+        <p>JOGOS DIGITAIS · PORTFÓLIO</p>
+      </div>
+    </section>
+
+    <!-- Informações pessoais e interesses do estudante. -->
+    <section class="secao" id="sobre">
+      <p class="etiqueta">01 / APRESENTAÇÃO</p>
+      <h2>Sobre mim</h2>
+      <div class="painel">
+        <p>Meu nome é Vítor Carvalho e curso Jogos Digitais. Gosto especialmente da parte visual dos jogos, principalmente arte 3D, design e animação. Também tenho estudado programação para entender melhor como os projetos funcionam por dentro.</p>
+        <p>Quando não estou estudando, costumo jogar. Alguns dos jogos que mais jogo são <strong>Helldivers 2</strong>, <strong>Warframe</strong> e <strong>Risk of Rain 2</strong>.</p>
+      </div>
+    </section>
+
+    <!-- Formação acadêmica e conhecimentos informados pelo estudante. -->
+    <section class="secao" id="formacao">
+      <p class="etiqueta">02 / ESTUDOS</p>
+      <h2>Formação</h2>
+      <div class="grade formacao-grade">
+        <article class="cartao">
+          <span class="numero">01</span>
+          <h3>Informática para Internet</h3>
+          <p>Formação técnica em Informática para Internet.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero">02</span>
+          <h3>Jogos Digitais</h3>
+          <p>Graduação em andamento — 4º semestre.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero">03</span>
+          <h3>Conhecimentos</h3>
+          <p>Conhecimentos básicos em Unity, C#, Python, HTML e CSS.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero">04</span>
+          <h3>Idiomas</h3>
+          <p>Português e inglês.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projeto real informado pelo estudante; o link abre a página externa. -->
+    <section class="secao" id="portfolio">
+      <p class="etiqueta">03 / TRABALHO</p>
+      <h2>Portfólio</h2>
+      <p class="introducao">Este é um projeto de jogo que faz parte do meu portfólio.</p>
+      <div class="grade projetos-grade">
+        <article class="cartao projeto">
+          <span class="tag">JOGO · PLATAFORMA / PUZZLE</span>
+          <h3>Oli, o gato: A magia do tamanho</h3>
+          <p>Projeto desenvolvido com Unity e C#. A proposta combina plataforma e resolução de puzzles.</p>
+          <div class="tecnologias" aria-label="Tecnologias utilizadas">
+            <span>Unity</span><span>C#</span>
+          </div>
+          <a href="https://gearsvenue.itch.io/oli-o-gato-a-magia-do-tamanho"
+            target="_blank" rel="noopener noreferrer">Ver o jogo no itch.io ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Formulário obrigatório da atividade: a validação e o envio são simulados em JavaScript. -->
+    <section class="secao" id="contato">
+      <p class="etiqueta">04 / CONTATO</p>
+      <h2>Entre em contato</h2>
+      <div class="contato-layout">
+        <div>
+          <p>O formulário abaixo faz parte desta atividade. Ele verifica os campos e mostra uma confirmação, mas não envia mensagens para um endereço real.</p>
+        </div>
+
+        <form id="form-contato" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required>
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+          <button class="botao" type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano"></span> Vítor Carvalho.</p>
+    <a href="#inicio">Voltar ao início ↑</a>
+  </footer>
+</body>
+</html>
