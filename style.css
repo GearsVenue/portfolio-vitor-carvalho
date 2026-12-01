@@ -6,6 +6,9 @@
   --suave: #aab2c5;
   --destaque: #9cff57;
   --linha: #30394b;
+  --hero-card-background: radial-gradient(circle at 50% 40%, #33452c 0%, #242d2b 42%, var(--superficie) 76%);
+  --orb-background: rgba(9, 17, 13, .28);
+  --orb-shadow: 0 0 32px rgba(156, 255, 87, .16);
 }
 
 * { box-sizing: border-box; }
@@ -26,6 +29,10 @@ body.claro {
   --suave: #596273;
   --destaque: #477f19;
   --linha: #d9dfd3;
+  /* No tema claro, o cartão e o círculo ficam suaves, sem o brilho verde difuso. */
+  --hero-card-background: linear-gradient(145deg, #ffffff 0%, #f3f7ee 100%);
+  --orb-background: linear-gradient(145deg, #fbfff7 0%, #eaf3e2 100%);
+  --orb-shadow: 0 8px 24px rgba(49, 91, 25, .10);
 }
 
 a { color: inherit; }
@@ -103,7 +110,8 @@ h1 span { color: var(--destaque); }
   min-height: 320px;
   border: 1px solid var(--linha);
   border-radius: 18px;
-  background: radial-gradient(circle at 50% 40%, #33452c, var(--superficie) 65%);
+  background: var(--hero-card-background);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .045);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -116,11 +124,13 @@ h1 span { color: var(--destaque); }
   place-content: center;
   border: 2px solid var(--destaque);
   border-radius: 50%;
+  background: var(--orb-background);
   color: var(--destaque);
   font-size: 3rem;
   font-weight: 900;
   letter-spacing: 3px;
-  box-shadow: 0 0 38px #9cff5733;
+  box-shadow: var(--orb-shadow);
+  transition: background .25s ease, box-shadow .25s ease, color .25s ease;
 }
 .hero-card p { color: var(--suave); font-size: .72rem; letter-spacing: 1.5px; margin-top: 26px; }
 
